@@ -1,5 +1,5 @@
 ## Welcome to the Seire wiki!
 
-* MVP list
-* Schema
+* [MVP list](https://github.com/Brekke-Green/fsp_seire/wiki/MVP-list)
+* [Schema]()
 
