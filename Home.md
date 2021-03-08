@@ -1,4 +1,4 @@
-Welcome to the Seire wiki!
+## Welcome to the Seire wiki!
 
-### * MVP list
-### * Schema
+* MVP list
+* Schema
