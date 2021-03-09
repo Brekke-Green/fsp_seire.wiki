@@ -1,3 +1,5 @@
+
+***
 users:
 
 ----------------------------------------------------------|
@@ -28,3 +30,5 @@ route_end_location    point/float    not null
 route_mileage    float    not null
 workout_start_time    timestamp    not null
 workout_end_time    timestamp    not null
+
+***
