@@ -1,4 +1,4 @@
-### users:
+users:
 
 ----------------------------------------------------------
 |id  |  integer  |  not null  |  primary key              |
