@@ -1,12 +1,12 @@
 ## Backend Routes
 
-### Athletes
+* ### Athletes
 
 
-### Routes
+* ### Routes
 
 
-### Workouts
+* ### Workouts
 
 
 
