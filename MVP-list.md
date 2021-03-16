@@ -1,5 +1,5 @@
 Seire is a clone of the popular fitness app, Strava. It allows users(athletes) to share their workouts (running, cycling, hiking, and walking) with other users. Users can also create/edit their own workout routes through Google Maps api integration. The user's routes and workouts can be viewed and commented on by other users that follow them.
-
+***
 ### 1. Hosting on Heroku (03/15/2021)
 
 ### 2. Creating new accounts, login, and guest/demo login. (03/16/2021)
