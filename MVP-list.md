@@ -1,6 +1,6 @@
 ### 1. Hosting on Heroku (03/15/2021)
 
-### 2. Creating new accounts, login, and guest/demo login.
+### 2. Creating new accounts, login, and guest/demo login. (03/16/2021)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating routes & saving workouts)
