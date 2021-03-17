@@ -1,17 +1,17 @@
 ## Backend Routes
 
-* ### Session 
+### Session 
 
 * `POST /api/session` - logs in user
 * `DELETE /api/session` -  logs out user
 
-* ### Athletes
+### Athletes
 
 * `GET /api/users/:id` - returns user information of matching id
 * `POST /api/users` - new user creation (sign up)
 * `GET /api/users/:id/users` - returns all user friend information for one specific user
 
-* ### Routes
+### Routes
 
 * `GET /api/users/:id/routes` returns all route information from routes created by one specific user
 * `GET /api/routes/:id` - returns specific route information
@@ -19,7 +19,7 @@
 * `PUT /api/routes/:id` - updates a specific route
 * `DELETE /api/routes/:id` - deletes a specific route
 
-* ### Workouts
+### Workouts
 
 * `GET /api/users/:id/workouts` - returns all route information from workouts created by one specific user
 * `GET /api/workouts/:id`  - returns specific workout information
