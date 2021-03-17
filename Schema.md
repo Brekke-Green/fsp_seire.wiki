@@ -10,6 +10,9 @@ users:
 |created_at  |  datetime  |  not null |
 |updated_at  |  datetime  |  not null |
 
+* user has_many routes
+* user has_many workouts
+* user has_many friends
 
 routes:
 
@@ -20,6 +23,12 @@ routes:
 |route_start_location  |  point/float  |  not null |
 |route_end_location  |  point/float  |  not null |
 |route_distance  |  float  |  not null |
+|created_at  |  datetime  |  not null |
+|updated_at  |  datetime  |  not null |
+
+* route belongs_to creator
+* route has_many workouts
+* route has_many athletes
 
 workout:
 
@@ -27,8 +36,19 @@ workout:
 | --- | --- | --- |
 |id  |  integer  |  not null, primary key |
 |user_id  |  integer  |  not null,    foreign key |
-|route_start_location  |  point/float  |  not null |
-|route_end_location  |  point/float  |  not null |
-|route_mileage  |  float  |  not null |
+|route_id |  integer  |  not null,    foreign key |
 |workout_start_time  |  timestamp  |  not null |
 |workout_end_time  |  timestamp  |  not null |
+|created_at  |  datetime  |  not null |
+|updated_at  |  datetime  |  not null |
+
+* workout belongs_to athlete
+* workout belongs_to route
+
+friends: 
+
+| column_name | data_type | details |
+| --- | --- | --- |
+|id  |  integer  |  not null, primary key |
+|user_id  |  integer  |  not null,    foreign key |
+|friend_id  |  integer  |  not null,    foreign key |
