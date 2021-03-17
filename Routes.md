@@ -13,7 +13,7 @@
 
 ### Routes
 
-* `GET /api/users/:id/routes` returns all route information from routes created by one specific user
+* `GET /api/users/:id/routes` - returns all route information from routes created by one specific user
 * `GET /api/routes/:id` - returns specific route information
 * `POST /api/routes` - creates a new route
 * `PUT /api/routes/:id` - updates a specific route
