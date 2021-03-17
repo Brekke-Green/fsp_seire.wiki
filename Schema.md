@@ -19,7 +19,7 @@ routes:
 |user_id  |  integer  |  not null,    foreign key |
 |route_start_location  |  point/float  |  not null |
 |route_end_location  |  point/float  |  not null |
-|route_mileage  |  float  |  not null |
+|route_distance  |  float  |  not null |
 
 workout:
 
