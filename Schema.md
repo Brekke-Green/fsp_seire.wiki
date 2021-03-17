@@ -20,6 +20,7 @@ routes:
 | --- | --- | --- |
 |id  |  integer  |  not null, primary key |
 |user_id  |  integer  |  not null,    foreign key |
+|route_name  |  string  |  not null, indexed, unique|
 |route_start_location  |  point/float  |  not null |
 |route_end_location  |  point/float  |  not null |
 |route_distance  |  float  |  not null |
@@ -37,6 +38,7 @@ workout:
 |id  |  integer  |  not null, primary key |
 |user_id  |  integer  |  not null,    foreign key |
 |route_id |  integer  |  not null,    foreign key |
+|workout_type  |  string  |  not null  |
 |workout_start_time  |  timestamp  |  not null |
 |workout_end_time  |  timestamp  |  not null |
 |created_at  |  datetime  |  not null |
