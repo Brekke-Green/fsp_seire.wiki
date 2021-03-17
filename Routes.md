@@ -1,5 +1,9 @@
 ## Backend Routes
 
+### Static Page
+
+* `GET /` - StaticPagesController#root
+
 ### Session 
 
 * `POST /api/session` - logs in user
